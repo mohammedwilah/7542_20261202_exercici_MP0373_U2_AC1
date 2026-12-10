@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playground Intro a JavaScript (22 Tasques)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Playground: Introducció Pràctica a JavaScript</h1>
+        <p>Obre la consola del navegador (F12) per veure els exercicis de sortida per consola.</p>
+    </header>
+
+    <main>
+        <!-- BLOC 1: PRIMERS CONTACTES (SENSE VARIABLES) -->
+        <h2 class="separador-bloc">Bloc 1: Primers contactes i manipulació directa</h2>
+
+        <!-- TASCA 1 -->
+        <section class="tasca">
+            <h3>1. El primer clic (Finestra Alert)</h3>
+            <div class="controls">
+                <button id="btnT1">Saluda'm</button>
+            </div>
+        </section>
+
+        <!-- TASCA 2 -->
+        <section class="tasca">
+            <h3>2. Escriure un missatge fix a la consola</h3>
+            <div class="controls">
+                <button id="btnT2">Enviar missatge a consola</button>
+            </div>
+            <div class="sortida">Obre la consola (F12) i prem el botó</div>
+        </section>
+
+        <!-- TASCA 3 -->
+        <section class="tasca">
+            <h3>3. Canviar text al DOM sense variables</h3>
+            <div class="controls">
+                <button id="btnT3">Canviar text</button>
+            </div>
+            <div class="sortida" id="outT3">Text original de l'HTML</div>
+        </section>
+
+        <!-- TASCA 4 -->
+        <section class="tasca">
+            <h3>4. Calculadora directa (sense variables)</h3>
+            <div class="controls">
+                <button id="btnT4">Quant fan 15 + 27?</button>
+            </div>
+            <div class="sortida" id="outT4">?</div>
+        </section>
+
+        <!-- TASCA 5 -->
+        <section class="tasca">
+            <h3>5. Esborrar contingut del DOM</h3>
+            <div class="controls">
+                <button id="btnT5">Netejar caixa</button>
+            </div>
+            <div class="sortida" id="outT5">Aquest text desapareixerà en prémer el botó.</div>
+        </section>
+
+        <!-- TASCA 6 -->
+        <section class="tasca">
+            <h3>6. Pintar el DOM des de JS (.style)</h3>
+            <div class="controls">
+                <button id="btnT6">Pintar de groc</button>
+            </div>
+            <div class="sortida" id="outT6">Caixa sense color</div>
+        </section>
+
+        <!-- BLOC 2: VARIABLES, TIPUS I ENTRADA DE DADES -->
+        <h2 class="separador-bloc">Bloc 2: Variables, tipus de dades i lectura d'inputs</h2>
+
+        <!-- TASCA 7 -->
+        <section class="tasca">
+            <h3>7. Crear una variable (const) i mostrar-la al DOM</h3>
+            <div class="controls">
+                <button id="btnT7">Mostrar variable</button>
+            </div>
+            <div class="sortida" id="outT7">Esperant execució...</div>
+        </section>
+
+        <!-- TASCA 8 (PONT: let vs const) -->
+        <section class="tasca">
+            <h3>8. Variable que canvia (let): Comptador de clics</h3>
+            <div class="controls">
+                <button id="btnT8">Sumar +1 clic</button>
+            </div>
+            <div class="sortida" id="outT8">Clics: 0</div>
+        </section>
+
+        <!-- TASCA 9 -->
+        <section class="tasca">
+            <h3>9. Llegir una variable del DOM (input) i mostrar-la al DOM</h3>
+            <div class="controls">
+                <input type="text" id="inT9" placeholder="Escriu un text...">
+                <button id="btnT9">Mostrar text</button>
+            </div>
+            <div class="sortida" id="outT9"></div>
+        </section>
+
+        <!-- TASCA 10 -->
+        <section class="tasca">
+            <h3>10. Llegir una variable i treure-la per consola</h3>
+            <div class="controls">
+                <input type="text" id="inT10" placeholder="Missatge per a la consola...">
+                <button id="btnT10">Enviar a Console</button>
+            </div>
+            <div class="sortida">Mira la consola (F12)</div>
+        </section>
+
+        <!-- TASCA 11 -->
+        <section class="tasca">
+            <h3>11. Llegir del DOM i mostrar el tipus de dada (typeof)</h3>
+            <div class="controls">
+                <input type="text" id="inT11" placeholder="Escriu un número o text...">
+                <button id="btnT11">Comprovar tipus</button>
+            </div>
+            <div class="sortida" id="outT11"></div>
+        </section>
+
+        <!-- TASCA 12 -->
+        <section class="tasca">
+            <h3>12. Llegir del DOM, convertir tipus (Number) i mostrar nou tipus</h3>
+            <div class="controls">
+                <input type="text" id="inT12" placeholder="Escriu un número...">
+                <button id="btnT12">Convertir i comprovar</button>
+            </div>
+            <div class="sortida" id="outT12"></div>
+        </section>
+
+        <!-- TASCA 13 -->
+        <section class="tasca">
+            <h3>13. Llegir dues variables del DOM, sumar-les i mostrar resultat</h3>
+            <div class="controls">
+                <input type="number" id="inT13A" placeholder="Número A">
+                <input type="number" id="inT13B" placeholder="Número B">
+                <button id="btnT13">Sumar</button>
+            </div>
+            <div class="sortida" id="outT13"></div>
+        </section>
+
+        <!-- BLOC 3: CONDICIONALS (PRESA DE DECISIONS) -->
+        <h2 class="separador-bloc">Bloc 3: Condicionals (if / else if / else)</h2>
+
+        <!-- TASCA 14 -->
+        <section class="tasca">
+            <h3>14. Condicional simple: Major o menor d'edat</h3>
+            <div class="controls">
+                <input type="number" id="inT14" placeholder="Introdueix la teva edat">
+                <button id="btnT14">Comprovar edat</button>
+            </div>
+            <div class="sortida" id="outT14"></div>
+        </section>
+
+        <!-- TASCA 15 (PONT: Mini-joc amb igualtat estricte ===) -->
+        <section class="tasca">
+            <h3>15. Endevina el número secret (de l'1 al 5)</h3>
+            <div class="controls">
+                <input type="number" id="inT15" placeholder="Número de l'1 al 5" min="1" max="5">
+                <button id="btnT15">Provar sort</button>
+            </div>
+            <div class="sortida" id="outT15"></div>
+        </section>
+
+        <!-- TASCA 16 -->
+        <section class="tasca">
+            <h3>16. Condicional múltiple: Any de naixement i Generació</h3>
+            <div class="controls">
+                <input type="number" id="inT16" placeholder="Any de naixement (ex: 1998)">
+                <button id="btnT16">Calcular generació</button>
+            </div>
+            <div class="sortida" id="outT16"></div>
+        </section>
+
+        <!-- BLOC 4: BUCLES (REPETICIONS) -->
+        <h2 class="separador-bloc">Bloc 4: Bucles i iteracions</h2>
+
+        <!-- TASCA 17 -->
+        <section class="tasca">
+            <h3>17. Compte enrere per consola (bucle for clàssic)</h3>
+            <div class="controls">
+                <input type="number" id="inT17" placeholder="Número inicial (ex: 5)">
+                <button id="btnT17">Compte enrere (Console)</button>
+            </div>
+            <div class="sortida">Mira la consola (F12)</div>
+        </section>
+
+        <!-- TASCA 18 -->
+        <section class="tasca">
+            <h3>18. Compte enrere per consola (for...in amb rang creat)</h3>
+            <div class="controls">
+                <input type="number" id="inT18" placeholder="Número inicial (ex: 5)">
+                <button id="btnT18">Compte enrere for...in</button>
+            </div>
+            <div class="sortida">Mira la consola (F12)</div>
+        </section>
+
+        <!-- TASCA 19 -->
+        <section class="tasca">
+            <h3>19. Compte enrere al DOM (sense setInterval, usant bucle)</h3>
+            <div class="controls">
+                <input type="number" id="inT19" placeholder="Número inicial (ex: 5)">
+                <button id="btnT19">Mostrar compte enrere</button>
+            </div>
+            <div class="sortida" id="outT19"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
